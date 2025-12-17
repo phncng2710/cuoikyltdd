@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241411792324",
+    "project_id": "hcaapp-ae754",
+    "storage_bucket": "hcaapp-ae754.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241411792324:android:dd66e67bba78e3651fd891",
+        "android_client_info": {
+          "package_name": "com.example.hca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAca2NKHunXw5dqEgRG5Eqnl8cOzRDlIKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
